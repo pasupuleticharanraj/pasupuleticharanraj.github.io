@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.cloud-attachments
+.freebuff
+*.tsbuildinfo
+sites/.wrangler
+screenshots
